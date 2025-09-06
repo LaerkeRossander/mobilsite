@@ -1,0 +1,90 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+p {
+  font-size: 1.2rem;
+  margin-block: 0.8rem;
+}
+main {
+  padding: 10px;
+  background-color: rgb(242, 199, 255);
+}
+@font-face {
+  font-family: "montserratthin";
+  src: url("./fonts/montserrat-variablefont_wght-webfont.woff") format("woff"),
+    url("./fonts/montserrat-variablefont_wght-webfont.woff2") format("woff2");
+
+  font-weight: normal;
+  font-style: normal;
+}
+h1 {
+  font-family: "montserratthin";
+  font-weight: 900;
+  background-color: rgb(235, 214, 255);
+  background: linear-gradient(white, rgb(235, 214, 255));
+  padding: 10px;
+  border-radius: 25px;
+  text-align: center;
+}
+
+.ledger-regular {
+  font-family: "Ledger", serif;
+  font-weight: 200;
+}
+
+p {
+  font-family: "ledger";
+  font-weight: 10;
+}
+
+.lora-uniquifier {
+  font-family: "Lora", serif;
+}
+
+h2 {
+  font-family: "lora";
+  background-color: rgb(235, 214, 255);
+  background: linear-gradient(white, rgb(235, 214, 255));
+  font-weight: 500;
+  border-radius: 10px;
+}
+
+h3 {
+  font-family: "lora";
+}
+
+a {
+  font-family: "lora";
+}
+
+table {
+  table-layout: auto;
+  background-color: rgb(235, 214, 255);
+  position: relative;
+  right: 137px;
+  border: 4px solid rgb(255, 255, 204);
+}
+
+footer {
+  font-family: ledger;
+}
+
+.specifikationer {
+  font-family: "ledger";
+  font-size: 1.2rem;
+  padding-left: 10%;
+}
+
+img {
+  border: 4px solid rgb(255, 255, 204);
+}
